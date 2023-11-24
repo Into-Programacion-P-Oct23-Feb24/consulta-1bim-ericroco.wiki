@@ -9,9 +9,6 @@ Los condicionales en Python permiten controlar el flujo del programa ejecutando 
 ## Ciclos repetitivos
 ### En Python, existen dos tipos principales de ciclos repetitivos: el bucle for y el bucle while. Estos permiten ejecutar un bloque de código varias veces de manera controlada.
 
-## Bucle for:
-### El bucle for se utiliza para iterar sobre una secuencia (como una lista, tupla, cadena de texto, diccionario, etc.) o un iterable en Python.
-
 ## Bucle while:
 ### El bucle while se ejecuta mientras una condición sea verdadera. Se repite mientras la condición especificada sea evaluada como True.
 ## Control de bucles:
